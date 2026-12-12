@@ -1,4 +1,3 @@
-# NMD-APEX-DRIVE
 # 🏎️ NMD APEX DRIVE – 2D Car Racing Game
 
 **NMD APEX DRIVE** is a browser-based 2D car racing game developed as a first-semester college project. The game challenges players to navigate through traffic, avoid obstacles, collect fuel and achieve the highest possible score while the speed and difficulty increase over time.
